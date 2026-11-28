@@ -1,10 +1,10 @@
 {
   "securities_trader_id": "9661",
   "securities_trader": "富邦-新店",
-  "generated_at": "2026-11-27T22:19:34Z",
+  "generated_at": "2026-11-28T21:17:48Z",
   "date_range": {
     "start": "2021-07-01",
-    "end": "2026-11-27",
+    "end": "2026-11-28",
     "min_observed_date": "2021-07-01",
     "max_observed_date": "2026-11-27"
   },
@@ -23,13 +23,13 @@
     "securities_trader_id": "9661",
     "securities_trader": "富邦-新店",
     "start_date": "2021-07-01",
-    "end_date": "2026-11-27",
-    "next_date": null,
+    "end_date": "2026-11-28",
+    "next_date": "2026-11-27",
     "last_completed_date": "2026-11-27",
     "last_attempted_date": "2026-11-27",
     "completed_trading_days": 1318,
     "rows_written": 5976870,
-    "status": "complete",
+    "status": "pending",
     "updated_at": "2026-11-27T22:19:34Z"
   }
 }
