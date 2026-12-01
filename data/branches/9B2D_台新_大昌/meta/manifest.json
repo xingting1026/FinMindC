@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "9B2D",
   "securities_trader": "台新-大昌",
-  "generated_at": "2026-11-29T21:27:31Z",
+  "generated_at": "2026-12-01T04:12:32Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-11-29",
+    "end": "2026-11-30",
     "min_observed_date": "2026-02-02",
-    "max_observed_date": "2026-11-27"
+    "max_observed_date": "2026-11-30"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9B2D_台新_大昌/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9B2D_台新_大昌/derived/stock_daily_agg.parquet",
-    "row_count": 167026,
+    "row_count": 167666,
     "min_date": "2026-02-02",
-    "max_date": "2026-11-27",
+    "max_date": "2026-11-30",
     "distinct_stock_count": 2537
   },
   "checkpoint": {
     "securities_trader_id": "9B2D",
     "securities_trader": "台新-大昌",
     "start_date": "2026-01-01",
-    "end_date": "2026-11-29",
-    "next_date": "2026-11-27",
-    "last_completed_date": "2026-11-27",
-    "last_attempted_date": "2026-11-27",
-    "completed_trading_days": 220,
-    "rows_written": 754410,
-    "status": "pending",
-    "updated_at": "2026-11-27T22:19:51Z"
+    "end_date": "2026-11-30",
+    "next_date": null,
+    "last_completed_date": "2026-11-30",
+    "last_attempted_date": "2026-11-30",
+    "completed_trading_days": 221,
+    "rows_written": 757099,
+    "status": "complete",
+    "updated_at": "2026-12-01T04:12:32Z"
   }
 }
