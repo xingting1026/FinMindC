@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "989N",
   "securities_trader": "元大-內湖",
-  "generated_at": "2026-12-02T11:59:59Z",
+  "generated_at": "2026-12-03T16:04:57Z",
   "date_range": {
     "start": "2021-07-01",
-    "end": "2026-12-01",
+    "end": "2026-12-03",
     "min_observed_date": "2021-07-01",
-    "max_observed_date": "2026-12-01"
+    "max_observed_date": "2026-12-03"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/989N_元大_內湖/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/989N_元大_內湖/derived/stock_daily_agg.parquet",
-    "row_count": 1131823,
+    "row_count": 1133601,
     "min_date": "2021-07-01",
-    "max_date": "2026-12-01",
-    "distinct_stock_count": 2843
+    "max_date": "2026-12-03",
+    "distinct_stock_count": 2847
   },
   "checkpoint": {
     "securities_trader_id": "989N",
     "securities_trader": "元大-內湖",
     "start_date": "2021-07-01",
-    "end_date": "2026-12-01",
+    "end_date": "2026-12-03",
     "next_date": null,
-    "last_completed_date": "2026-12-01",
-    "last_attempted_date": "2026-12-01",
-    "completed_trading_days": 1320,
-    "rows_written": 4870657,
+    "last_completed_date": "2026-12-03",
+    "last_attempted_date": "2026-12-02",
+    "completed_trading_days": 1322,
+    "rows_written": 4880782,
     "status": "complete",
-    "updated_at": "2026-12-02T11:59:59Z"
+    "updated_at": "2026-12-03T16:04:57Z"
   }
 }

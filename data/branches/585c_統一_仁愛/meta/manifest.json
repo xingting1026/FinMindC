@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "585c",
   "securities_trader": "統一-仁愛",
-  "generated_at": "2026-12-02T11:59:16Z",
+  "generated_at": "2026-12-03T16:04:20Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-01",
+    "end": "2026-12-03",
     "min_observed_date": "2026-01-02",
-    "max_observed_date": "2026-12-01"
+    "max_observed_date": "2026-12-03"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/585c_統一_仁愛/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/585c_統一_仁愛/derived/stock_daily_agg.parquet",
-    "row_count": 113901,
+    "row_count": 114753,
     "min_date": "2026-01-02",
-    "max_date": "2026-12-01",
-    "distinct_stock_count": 2224
+    "max_date": "2026-12-03",
+    "distinct_stock_count": 2229
   },
   "checkpoint": {
     "securities_trader_id": "585c",
     "securities_trader": "統一-仁愛",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-01",
+    "end_date": "2026-12-03",
     "next_date": null,
-    "last_completed_date": "2026-12-01",
-    "last_attempted_date": "2026-12-01",
-    "completed_trading_days": 222,
-    "rows_written": 494452,
+    "last_completed_date": "2026-12-03",
+    "last_attempted_date": "2026-12-02",
+    "completed_trading_days": 224,
+    "rows_written": 498746,
     "status": "complete",
-    "updated_at": "2026-12-02T11:59:15Z"
+    "updated_at": "2026-12-03T16:04:20Z"
   }
 }

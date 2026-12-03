@@ -2,12 +2,12 @@
   "securities_trader_id": "920D",
   "securities_trader": "凱基-市府",
   "start_date": "2026-01-01",
-  "end_date": "2026-12-01",
+  "end_date": "2026-12-03",
   "next_date": null,
-  "last_completed_date": "2026-12-01",
-  "last_attempted_date": "2026-12-01",
-  "completed_trading_days": 222,
-  "rows_written": 572507,
+  "last_completed_date": "2026-12-03",
+  "last_attempted_date": "2026-12-02",
+  "completed_trading_days": 224,
+  "rows_written": 576964,
   "status": "complete",
-  "updated_at": "2026-12-02T11:59:29Z"
+  "updated_at": "2026-12-03T16:04:31Z"
 }
