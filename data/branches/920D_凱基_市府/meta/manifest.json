@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "920D",
   "securities_trader": "凱基-市府",
-  "generated_at": "2026-12-03T16:04:31Z",
+  "generated_at": "2026-12-04T21:39:12Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-03",
+    "end": "2026-12-04",
     "min_observed_date": "2026-01-02",
-    "max_observed_date": "2026-12-03"
+    "max_observed_date": "2026-12-04"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/920D_凱基_市府/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/920D_凱基_市府/derived/stock_daily_agg.parquet",
-    "row_count": 145983,
+    "row_count": 146495,
     "min_date": "2026-01-02",
-    "max_date": "2026-12-03",
-    "distinct_stock_count": 2448
+    "max_date": "2026-12-04",
+    "distinct_stock_count": 2449
   },
   "checkpoint": {
     "securities_trader_id": "920D",
     "securities_trader": "凱基-市府",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-03",
+    "end_date": "2026-12-04",
     "next_date": null,
-    "last_completed_date": "2026-12-03",
-    "last_attempted_date": "2026-12-02",
-    "completed_trading_days": 224,
-    "rows_written": 576964,
+    "last_completed_date": "2026-12-04",
+    "last_attempted_date": "2026-12-04",
+    "completed_trading_days": 225,
+    "rows_written": 579190,
     "status": "complete",
-    "updated_at": "2026-12-03T16:04:31Z"
+    "updated_at": "2026-12-04T21:39:12Z"
   }
 }

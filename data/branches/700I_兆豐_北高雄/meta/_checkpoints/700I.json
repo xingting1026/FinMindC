@@ -2,12 +2,12 @@
   "securities_trader_id": "700I",
   "securities_trader": "兆豐-北高雄",
   "start_date": "2026-01-01",
-  "end_date": "2026-12-03",
+  "end_date": "2026-12-04",
   "next_date": null,
-  "last_completed_date": "2026-12-03",
-  "last_attempted_date": "2026-12-02",
-  "completed_trading_days": 224,
-  "rows_written": 768733,
+  "last_completed_date": "2026-12-04",
+  "last_attempted_date": "2026-12-04",
+  "completed_trading_days": 225,
+  "rows_written": 771802,
   "status": "complete",
-  "updated_at": "2026-12-03T16:04:23Z"
+  "updated_at": "2026-12-04T21:39:04Z"
 }

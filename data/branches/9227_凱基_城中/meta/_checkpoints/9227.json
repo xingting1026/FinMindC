@@ -2,12 +2,12 @@
   "securities_trader_id": "9227",
   "securities_trader": "凱基-城中",
   "start_date": "2021-07-01",
-  "end_date": "2026-12-03",
+  "end_date": "2026-12-04",
   "next_date": null,
-  "last_completed_date": "2026-12-03",
-  "last_attempted_date": "2026-12-03",
-  "completed_trading_days": 1322,
-  "rows_written": 3495669,
+  "last_completed_date": "2026-12-04",
+  "last_attempted_date": "2026-12-04",
+  "completed_trading_days": 1323,
+  "rows_written": 3500150,
   "status": "complete",
-  "updated_at": "2026-12-03T16:04:34Z"
+  "updated_at": "2026-12-04T21:39:15Z"
 }

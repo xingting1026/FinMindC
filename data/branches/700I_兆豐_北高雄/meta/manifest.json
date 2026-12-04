@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "700I",
   "securities_trader": "兆豐-北高雄",
-  "generated_at": "2026-12-03T16:04:23Z",
+  "generated_at": "2026-12-04T21:39:04Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-03",
+    "end": "2026-12-04",
     "min_observed_date": "2026-01-02",
-    "max_observed_date": "2026-12-03"
+    "max_observed_date": "2026-12-04"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/700I_兆豐_北高雄/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/700I_兆豐_北高雄/derived/stock_daily_agg.parquet",
-    "row_count": 173829,
+    "row_count": 174457,
     "min_date": "2026-01-02",
-    "max_date": "2026-12-03",
-    "distinct_stock_count": 2514
+    "max_date": "2026-12-04",
+    "distinct_stock_count": 2515
   },
   "checkpoint": {
     "securities_trader_id": "700I",
     "securities_trader": "兆豐-北高雄",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-03",
+    "end_date": "2026-12-04",
     "next_date": null,
-    "last_completed_date": "2026-12-03",
-    "last_attempted_date": "2026-12-02",
-    "completed_trading_days": 224,
-    "rows_written": 768733,
+    "last_completed_date": "2026-12-04",
+    "last_attempted_date": "2026-12-04",
+    "completed_trading_days": 225,
+    "rows_written": 771802,
     "status": "complete",
-    "updated_at": "2026-12-03T16:04:23Z"
+    "updated_at": "2026-12-04T21:39:04Z"
   }
 }
