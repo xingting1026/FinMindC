@@ -2,12 +2,12 @@
   "securities_trader_id": "9667",
   "securities_trader": "富邦-台南",
   "start_date": "2026-01-01",
-  "end_date": "2026-12-04",
+  "end_date": "2026-12-07",
   "next_date": null,
-  "last_completed_date": "2026-12-04",
-  "last_attempted_date": "2026-12-04",
-  "completed_trading_days": 225,
-  "rows_written": 1455335,
+  "last_completed_date": "2026-12-07",
+  "last_attempted_date": "2026-12-07",
+  "completed_trading_days": 226,
+  "rows_written": 1460548,
   "status": "complete",
-  "updated_at": "2026-12-04T21:39:26Z"
+  "updated_at": "2026-12-08T03:10:54Z"
 }
