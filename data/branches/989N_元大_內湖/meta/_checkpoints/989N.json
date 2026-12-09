@@ -2,12 +2,12 @@
   "securities_trader_id": "989N",
   "securities_trader": "元大-內湖",
   "start_date": "2021-07-01",
-  "end_date": "2026-12-07",
+  "end_date": "2026-12-08",
   "next_date": null,
-  "last_completed_date": "2026-12-07",
-  "last_attempted_date": "2026-12-07",
-  "completed_trading_days": 1324,
-  "rows_written": 4890157,
+  "last_completed_date": "2026-12-08",
+  "last_attempted_date": "2026-12-08",
+  "completed_trading_days": 1325,
+  "rows_written": 4894337,
   "status": "complete",
-  "updated_at": "2026-12-08T03:11:06Z"
+  "updated_at": "2026-12-09T00:19:37Z"
 }

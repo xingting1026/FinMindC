@@ -2,12 +2,12 @@
   "securities_trader_id": "9801",
   "securities_trader": "元大-松江",
   "start_date": "2026-01-01",
-  "end_date": "2026-12-07",
+  "end_date": "2026-12-08",
   "next_date": null,
-  "last_completed_date": "2026-12-07",
-  "last_attempted_date": "2026-12-07",
-  "completed_trading_days": 226,
-  "rows_written": 854053,
+  "last_completed_date": "2026-12-08",
+  "last_attempted_date": "2026-12-08",
+  "completed_trading_days": 227,
+  "rows_written": 856572,
   "status": "complete",
-  "updated_at": "2026-12-08T03:10:56Z"
+  "updated_at": "2026-12-09T00:19:27Z"
 }
