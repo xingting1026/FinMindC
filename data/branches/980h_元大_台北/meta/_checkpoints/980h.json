@@ -2,12 +2,12 @@
   "securities_trader_id": "980h",
   "securities_trader": "元大-台北",
   "start_date": "2021-07-01",
-  "end_date": "2026-12-08",
+  "end_date": "2026-12-09",
   "next_date": null,
-  "last_completed_date": "2026-12-08",
-  "last_attempted_date": "2026-12-08",
-  "completed_trading_days": 1325,
-  "rows_written": 3467105,
+  "last_completed_date": "2026-12-09",
+  "last_attempted_date": "2026-12-09",
+  "completed_trading_days": 1326,
+  "rows_written": 3470309,
   "status": "complete",
-  "updated_at": "2026-12-09T00:19:30Z"
+  "updated_at": "2026-12-10T04:33:16Z"
 }

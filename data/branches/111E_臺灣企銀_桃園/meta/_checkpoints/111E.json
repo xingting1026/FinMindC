@@ -2,12 +2,12 @@
   "securities_trader_id": "111E",
   "securities_trader": "臺灣企銀-桃園",
   "start_date": "2026-01-01",
-  "end_date": "2026-12-08",
+  "end_date": "2026-12-09",
   "next_date": null,
-  "last_completed_date": "2026-12-08",
-  "last_attempted_date": "2026-12-08",
-  "completed_trading_days": 227,
-  "rows_written": 378837,
+  "last_completed_date": "2026-12-09",
+  "last_attempted_date": "2026-12-09",
+  "completed_trading_days": 228,
+  "rows_written": 379967,
   "status": "complete",
-  "updated_at": "2026-12-09T00:18:59Z"
+  "updated_at": "2026-12-10T04:32:43Z"
 }
