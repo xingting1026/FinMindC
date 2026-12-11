@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "779v",
   "securities_trader": "國票-台中",
-  "generated_at": "2026-12-10T04:32:50Z",
+  "generated_at": "2026-12-11T06:48:03Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-09",
+    "end": "2026-12-10",
     "min_observed_date": "2026-01-02",
-    "max_observed_date": "2026-12-09"
+    "max_observed_date": "2026-12-10"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/779v_國票_台中/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/779v_國票_台中/derived/stock_daily_agg.parquet",
-    "row_count": 144295,
+    "row_count": 144786,
     "min_date": "2026-01-02",
-    "max_date": "2026-12-09",
-    "distinct_stock_count": 2440
+    "max_date": "2026-12-10",
+    "distinct_stock_count": 2442
   },
   "checkpoint": {
     "securities_trader_id": "779v",
     "securities_trader": "國票-台中",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-09",
+    "end_date": "2026-12-10",
     "next_date": null,
-    "last_completed_date": "2026-12-09",
-    "last_attempted_date": "2026-12-09",
-    "completed_trading_days": 228,
-    "rows_written": 565465,
+    "last_completed_date": "2026-12-10",
+    "last_attempted_date": "2026-12-10",
+    "completed_trading_days": 229,
+    "rows_written": 567215,
     "status": "complete",
-    "updated_at": "2026-12-10T04:32:50Z"
+    "updated_at": "2026-12-11T06:48:03Z"
   }
 }

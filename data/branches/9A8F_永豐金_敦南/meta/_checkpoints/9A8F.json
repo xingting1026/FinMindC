@@ -2,12 +2,12 @@
   "securities_trader_id": "9A8F",
   "securities_trader": "永豐金-敦南",
   "start_date": "2026-01-01",
-  "end_date": "2026-12-09",
+  "end_date": "2026-12-10",
   "next_date": null,
-  "last_completed_date": "2026-12-09",
-  "last_attempted_date": "2026-12-09",
-  "completed_trading_days": 228,
-  "rows_written": 1391533,
+  "last_completed_date": "2026-12-10",
+  "last_attempted_date": "2026-12-10",
+  "completed_trading_days": 229,
+  "rows_written": 1395689,
   "status": "complete",
-  "updated_at": "2026-12-10T04:33:26Z"
+  "updated_at": "2026-12-11T06:48:41Z"
 }
