@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "918W",
   "securities_trader": "群益金鼎-忠孝",
-  "generated_at": "2026-12-11T06:48:07Z",
+  "generated_at": "2026-12-12T06:45:05Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-10",
+    "end": "2026-12-11",
     "min_observed_date": "2026-01-02",
-    "max_observed_date": "2026-12-10"
+    "max_observed_date": "2026-12-11"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/918W_群益金鼎_忠孝/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/918W_群益金鼎_忠孝/derived/stock_daily_agg.parquet",
-    "row_count": 136894,
+    "row_count": 137362,
     "min_date": "2026-01-02",
-    "max_date": "2026-12-10",
+    "max_date": "2026-12-11",
     "distinct_stock_count": 2377
   },
   "checkpoint": {
     "securities_trader_id": "918W",
     "securities_trader": "群益金鼎-忠孝",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-10",
+    "end_date": "2026-12-11",
     "next_date": null,
-    "last_completed_date": "2026-12-10",
-    "last_attempted_date": "2026-12-10",
-    "completed_trading_days": 229,
-    "rows_written": 561566,
+    "last_completed_date": "2026-12-11",
+    "last_attempted_date": "2026-12-11",
+    "completed_trading_days": 230,
+    "rows_written": 563393,
     "status": "complete",
-    "updated_at": "2026-12-11T06:48:07Z"
+    "updated_at": "2026-12-12T06:45:05Z"
   }
 }
