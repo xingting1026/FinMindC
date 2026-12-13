@@ -1,10 +1,10 @@
 {
   "securities_trader_id": "9359",
   "securities_trader": "華南永昌-中正",
-  "generated_at": "2026-12-12T06:45:16Z",
+  "generated_at": "2026-12-13T05:22:09Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-11",
+    "end": "2026-12-12",
     "min_observed_date": "2026-01-02",
     "max_observed_date": "2026-12-11"
   },
@@ -23,13 +23,13 @@
     "securities_trader_id": "9359",
     "securities_trader": "華南永昌-中正",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-11",
-    "next_date": null,
+    "end_date": "2026-12-12",
+    "next_date": "2026-12-11",
     "last_completed_date": "2026-12-11",
     "last_attempted_date": "2026-12-11",
     "completed_trading_days": 230,
     "rows_written": 839824,
-    "status": "complete",
+    "status": "pending",
     "updated_at": "2026-12-12T06:45:16Z"
   }
 }
