@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "1230",
   "securities_trader": "彰銀",
-  "generated_at": "2026-12-15T10:59:40Z",
+  "generated_at": "2026-12-16T06:47:49Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-14",
+    "end": "2026-12-15",
     "min_observed_date": "2026-01-02",
-    "max_observed_date": "2026-12-14"
+    "max_observed_date": "2026-12-15"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/1230_彰銀/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/1230_彰銀/derived/stock_daily_agg.parquet",
-    "row_count": 122407,
+    "row_count": 122817,
     "min_date": "2026-01-02",
-    "max_date": "2026-12-14",
-    "distinct_stock_count": 2303
+    "max_date": "2026-12-15",
+    "distinct_stock_count": 2304
   },
   "checkpoint": {
     "securities_trader_id": "1230",
     "securities_trader": "彰銀",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-14",
+    "end_date": "2026-12-15",
     "next_date": null,
-    "last_completed_date": "2026-12-14",
-    "last_attempted_date": "2026-12-14",
-    "completed_trading_days": 231,
-    "rows_written": 447425,
+    "last_completed_date": "2026-12-15",
+    "last_attempted_date": "2026-12-15",
+    "completed_trading_days": 232,
+    "rows_written": 448935,
     "status": "complete",
-    "updated_at": "2026-12-15T10:59:40Z"
+    "updated_at": "2026-12-16T06:47:49Z"
   }
 }

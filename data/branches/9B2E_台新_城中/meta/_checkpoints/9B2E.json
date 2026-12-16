@@ -2,12 +2,12 @@
   "securities_trader_id": "9B2E",
   "securities_trader": "台新-城中",
   "start_date": "2026-01-01",
-  "end_date": "2026-12-14",
+  "end_date": "2026-12-15",
   "next_date": null,
-  "last_completed_date": "2026-12-14",
-  "last_attempted_date": "2026-12-14",
-  "completed_trading_days": 231,
-  "rows_written": 761453,
+  "last_completed_date": "2026-12-15",
+  "last_attempted_date": "2026-12-15",
+  "completed_trading_days": 232,
+  "rows_written": 764082,
   "status": "complete",
-  "updated_at": "2026-12-15T11:00:24Z"
+  "updated_at": "2026-12-16T06:48:44Z"
 }
