@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "9816",
   "securities_trader": "元大-新竹",
-  "generated_at": "2026-12-16T21:56:58Z",
+  "generated_at": "2026-12-17T18:39:08Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-16",
+    "end": "2026-12-17",
     "min_observed_date": "2026-01-02",
-    "max_observed_date": "2026-12-16"
+    "max_observed_date": "2026-12-17"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9816_元大_新竹/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9816_元大_新竹/derived/stock_daily_agg.parquet",
-    "row_count": 193748,
+    "row_count": 194429,
     "min_date": "2026-01-02",
-    "max_date": "2026-12-16",
+    "max_date": "2026-12-17",
     "distinct_stock_count": 2566
   },
   "checkpoint": {
     "securities_trader_id": "9816",
     "securities_trader": "元大-新竹",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-16",
+    "end_date": "2026-12-17",
     "next_date": null,
-    "last_completed_date": "2026-12-16",
-    "last_attempted_date": "2026-12-16",
-    "completed_trading_days": 233,
-    "rows_written": 1005201,
+    "last_completed_date": "2026-12-17",
+    "last_attempted_date": "2026-12-17",
+    "completed_trading_days": 234,
+    "rows_written": 1008318,
     "status": "complete",
-    "updated_at": "2026-12-16T21:56:58Z"
+    "updated_at": "2026-12-17T18:39:08Z"
   }
 }

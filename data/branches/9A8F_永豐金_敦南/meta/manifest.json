@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "9A8F",
   "securities_trader": "永豐金-敦南",
-  "generated_at": "2026-12-16T21:57:04Z",
+  "generated_at": "2026-12-17T18:39:14Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-16",
+    "end": "2026-12-17",
     "min_observed_date": "2026-01-02",
-    "max_observed_date": "2026-12-16"
+    "max_observed_date": "2026-12-17"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9A8F_永豐金_敦南/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9A8F_永豐金_敦南/derived/stock_daily_agg.parquet",
-    "row_count": 254115,
+    "row_count": 254987,
     "min_date": "2026-01-02",
-    "max_date": "2026-12-16",
-    "distinct_stock_count": 2714
+    "max_date": "2026-12-17",
+    "distinct_stock_count": 2715
   },
   "checkpoint": {
     "securities_trader_id": "9A8F",
     "securities_trader": "永豐金-敦南",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-16",
+    "end_date": "2026-12-17",
     "next_date": null,
-    "last_completed_date": "2026-12-16",
-    "last_attempted_date": "2026-12-16",
-    "completed_trading_days": 233,
-    "rows_written": 1417373,
+    "last_completed_date": "2026-12-17",
+    "last_attempted_date": "2026-12-17",
+    "completed_trading_days": 234,
+    "rows_written": 1421957,
     "status": "complete",
-    "updated_at": "2026-12-16T21:57:04Z"
+    "updated_at": "2026-12-17T18:39:14Z"
   }
 }

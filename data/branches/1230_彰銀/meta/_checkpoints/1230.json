@@ -2,12 +2,12 @@
   "securities_trader_id": "1230",
   "securities_trader": "彰銀",
   "start_date": "2026-01-01",
-  "end_date": "2026-12-16",
+  "end_date": "2026-12-17",
   "next_date": null,
-  "last_completed_date": "2026-12-16",
-  "last_attempted_date": "2026-12-16",
-  "completed_trading_days": 233,
-  "rows_written": 450808,
+  "last_completed_date": "2026-12-17",
+  "last_attempted_date": "2026-12-17",
+  "completed_trading_days": 234,
+  "rows_written": 452187,
   "status": "complete",
-  "updated_at": "2026-12-16T21:56:21Z"
+  "updated_at": "2026-12-17T18:38:26Z"
 }
