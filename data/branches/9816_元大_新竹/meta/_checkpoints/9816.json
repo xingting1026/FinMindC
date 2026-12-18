@@ -2,12 +2,12 @@
   "securities_trader_id": "9816",
   "securities_trader": "元大-新竹",
   "start_date": "2026-01-01",
-  "end_date": "2026-12-17",
+  "end_date": "2026-12-18",
   "next_date": null,
-  "last_completed_date": "2026-12-17",
-  "last_attempted_date": "2026-12-17",
-  "completed_trading_days": 234,
-  "rows_written": 1008318,
+  "last_completed_date": "2026-12-18",
+  "last_attempted_date": "2026-12-18",
+  "completed_trading_days": 235,
+  "rows_written": 1012277,
   "status": "complete",
-  "updated_at": "2026-12-17T18:39:08Z"
+  "updated_at": "2026-12-18T18:22:41Z"
 }

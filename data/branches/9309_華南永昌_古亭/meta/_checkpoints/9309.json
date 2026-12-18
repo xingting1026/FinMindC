@@ -2,12 +2,12 @@
   "securities_trader_id": "9309",
   "securities_trader": "華南永昌-古亭",
   "start_date": "2026-01-01",
-  "end_date": "2026-12-17",
+  "end_date": "2026-12-18",
   "next_date": null,
-  "last_completed_date": "2026-12-17",
-  "last_attempted_date": "2026-12-17",
-  "completed_trading_days": 234,
-  "rows_written": 569805,
+  "last_completed_date": "2026-12-18",
+  "last_attempted_date": "2026-12-18",
+  "completed_trading_days": 235,
+  "rows_written": 572337,
   "status": "complete",
-  "updated_at": "2026-12-17T18:38:46Z"
+  "updated_at": "2026-12-18T18:22:21Z"
 }
