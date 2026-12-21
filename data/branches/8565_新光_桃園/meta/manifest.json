@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "8565",
   "securities_trader": "新光-桃園",
-  "generated_at": "2026-12-20T17:56:00Z",
+  "generated_at": "2026-12-21T21:51:10Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "min_observed_date": "2026-01-02",
-    "max_observed_date": "2026-12-18"
+    "max_observed_date": "2026-12-21"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/8565_新光_桃園/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/8565_新光_桃園/derived/stock_daily_agg.parquet",
-    "row_count": 264703,
+    "row_count": 265573,
     "min_date": "2026-01-02",
-    "max_date": "2026-12-18",
+    "max_date": "2026-12-21",
     "distinct_stock_count": 2695
   },
   "checkpoint": {
     "securities_trader_id": "8565",
     "securities_trader": "新光-桃園",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-20",
-    "next_date": "2026-12-18",
-    "last_completed_date": "2026-12-18",
-    "last_attempted_date": "2026-12-18",
-    "completed_trading_days": 235,
-    "rows_written": 1615468,
-    "status": "pending",
-    "updated_at": "2026-12-18T18:22:11Z"
+    "end_date": "2026-12-21",
+    "next_date": null,
+    "last_completed_date": "2026-12-21",
+    "last_attempted_date": "2026-12-21",
+    "completed_trading_days": 236,
+    "rows_written": 1620191,
+    "status": "complete",
+    "updated_at": "2026-12-21T21:51:10Z"
   }
 }

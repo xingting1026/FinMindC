@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "9359",
   "securities_trader": "華南永昌-中正",
-  "generated_at": "2026-12-20T17:56:02Z",
+  "generated_at": "2026-12-21T21:51:22Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "min_observed_date": "2026-01-02",
-    "max_observed_date": "2026-12-18"
+    "max_observed_date": "2026-12-21"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9359_華南永昌_中正/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9359_華南永昌_中正/derived/stock_daily_agg.parquet",
-    "row_count": 184788,
+    "row_count": 185432,
     "min_date": "2026-01-02",
-    "max_date": "2026-12-18",
-    "distinct_stock_count": 2592
+    "max_date": "2026-12-21",
+    "distinct_stock_count": 2593
   },
   "checkpoint": {
     "securities_trader_id": "9359",
     "securities_trader": "華南永昌-中正",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-20",
-    "next_date": "2026-12-18",
-    "last_completed_date": "2026-12-18",
-    "last_attempted_date": "2026-12-18",
-    "completed_trading_days": 235,
-    "rows_written": 855488,
-    "status": "pending",
-    "updated_at": "2026-12-18T18:22:23Z"
+    "end_date": "2026-12-21",
+    "next_date": null,
+    "last_completed_date": "2026-12-21",
+    "last_attempted_date": "2026-12-21",
+    "completed_trading_days": 236,
+    "rows_written": 858204,
+    "status": "complete",
+    "updated_at": "2026-12-21T21:51:22Z"
   }
 }
