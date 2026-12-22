@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "7003",
   "securities_trader": "兆豐-台中",
-  "generated_at": "2026-12-21T21:51:04Z",
+  "generated_at": "2026-12-22T20:01:26Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-21",
+    "end": "2026-12-22",
     "min_observed_date": "2026-01-02",
-    "max_observed_date": "2026-12-21"
+    "max_observed_date": "2026-12-22"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/7003_兆豐_台中/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/7003_兆豐_台中/derived/stock_daily_agg.parquet",
-    "row_count": 164471,
+    "row_count": 165027,
     "min_date": "2026-01-02",
-    "max_date": "2026-12-21",
-    "distinct_stock_count": 2506
+    "max_date": "2026-12-22",
+    "distinct_stock_count": 2508
   },
   "checkpoint": {
     "securities_trader_id": "7003",
     "securities_trader": "兆豐-台中",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-21",
+    "end_date": "2026-12-22",
     "next_date": null,
-    "last_completed_date": "2026-12-21",
-    "last_attempted_date": "2026-12-21",
-    "completed_trading_days": 236,
-    "rows_written": 689179,
+    "last_completed_date": "2026-12-22",
+    "last_attempted_date": "2026-12-22",
+    "completed_trading_days": 237,
+    "rows_written": 691593,
     "status": "complete",
-    "updated_at": "2026-12-21T21:51:04Z"
+    "updated_at": "2026-12-22T20:01:26Z"
   }
 }

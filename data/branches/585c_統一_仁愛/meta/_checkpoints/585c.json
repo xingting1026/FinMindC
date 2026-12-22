@@ -2,12 +2,12 @@
   "securities_trader_id": "585c",
   "securities_trader": "統一-仁愛",
   "start_date": "2026-01-01",
-  "end_date": "2026-12-21",
+  "end_date": "2026-12-22",
   "next_date": null,
-  "last_completed_date": "2026-12-21",
-  "last_attempted_date": "2026-12-21",
-  "completed_trading_days": 236,
-  "rows_written": 522298,
+  "last_completed_date": "2026-12-22",
+  "last_attempted_date": "2026-12-22",
+  "completed_trading_days": 237,
+  "rows_written": 524396,
   "status": "complete",
-  "updated_at": "2026-12-21T21:51:02Z"
+  "updated_at": "2026-12-22T20:01:24Z"
 }
