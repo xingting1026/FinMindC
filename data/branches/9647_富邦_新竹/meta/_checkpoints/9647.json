@@ -2,12 +2,12 @@
   "securities_trader_id": "9647",
   "securities_trader": "富邦-新竹",
   "start_date": "2026-01-01",
-  "end_date": "2026-12-22",
+  "end_date": "2026-12-23",
   "next_date": null,
-  "last_completed_date": "2026-12-22",
-  "last_attempted_date": "2026-12-22",
-  "completed_trading_days": 237,
-  "rows_written": 1798973,
+  "last_completed_date": "2026-12-23",
+  "last_attempted_date": "2026-12-23",
+  "completed_trading_days": 238,
+  "rows_written": 1806003,
   "status": "complete",
-  "updated_at": "2026-12-22T20:01:49Z"
+  "updated_at": "2026-12-23T19:43:23Z"
 }
