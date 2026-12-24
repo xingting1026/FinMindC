@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "980h",
   "securities_trader": "元大-台北",
-  "generated_at": "2026-12-23T19:43:33Z",
+  "generated_at": "2026-12-24T19:41:13Z",
   "date_range": {
     "start": "2021-07-01",
-    "end": "2026-12-23",
+    "end": "2026-12-24",
     "min_observed_date": "2021-07-01",
-    "max_observed_date": "2026-12-23"
+    "max_observed_date": "2026-12-24"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/980h_元大_台北/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/980h_元大_台北/derived/stock_daily_agg.parquet",
-    "row_count": 920157,
+    "row_count": 920869,
     "min_date": "2021-07-01",
-    "max_date": "2026-12-23",
-    "distinct_stock_count": 2872
+    "max_date": "2026-12-24",
+    "distinct_stock_count": 2873
   },
   "checkpoint": {
     "securities_trader_id": "980h",
     "securities_trader": "元大-台北",
     "start_date": "2021-07-01",
-    "end_date": "2026-12-23",
+    "end_date": "2026-12-24",
     "next_date": null,
-    "last_completed_date": "2026-12-23",
-    "last_attempted_date": "2026-12-23",
-    "completed_trading_days": 1336,
-    "rows_written": 3510820,
+    "last_completed_date": "2026-12-24",
+    "last_attempted_date": "2026-12-24",
+    "completed_trading_days": 1337,
+    "rows_written": 3514176,
     "status": "complete",
-    "updated_at": "2026-12-23T19:43:33Z"
+    "updated_at": "2026-12-24T19:41:13Z"
   }
 }
