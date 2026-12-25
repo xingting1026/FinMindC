@@ -1,10 +1,10 @@
 {
   "securities_trader_id": "8565",
   "securities_trader": "新光-桃園",
-  "generated_at": "2026-12-24T19:40:45Z",
+  "generated_at": "2026-12-25T19:27:36Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-24",
+    "end": "2026-12-25",
     "min_observed_date": "2026-01-02",
     "max_observed_date": "2026-12-24"
   },
@@ -23,13 +23,13 @@
     "securities_trader_id": "8565",
     "securities_trader": "新光-桃園",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-24",
-    "next_date": null,
+    "end_date": "2026-12-25",
+    "next_date": "2026-12-24",
     "last_completed_date": "2026-12-24",
     "last_attempted_date": "2026-12-24",
     "completed_trading_days": 239,
     "rows_written": 1636647,
-    "status": "complete",
+    "status": "pending",
     "updated_at": "2026-12-24T19:40:45Z"
   }
 }
