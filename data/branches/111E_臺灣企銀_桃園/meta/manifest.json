@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "111E",
   "securities_trader": "臺灣企銀-桃園",
-  "generated_at": "2026-12-27T18:35:18Z",
+  "generated_at": "2026-12-28T23:30:59Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-27",
+    "end": "2026-12-28",
     "min_observed_date": "2026-01-02",
-    "max_observed_date": "2026-12-24"
+    "max_observed_date": "2026-12-28"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/111E_臺灣企銀_桃園/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/111E_臺灣企銀_桃園/derived/stock_daily_agg.parquet",
-    "row_count": 112954,
+    "row_count": 113267,
     "min_date": "2026-01-02",
-    "max_date": "2026-12-24",
+    "max_date": "2026-12-28",
     "distinct_stock_count": 2201
   },
   "checkpoint": {
     "securities_trader_id": "111E",
     "securities_trader": "臺灣企銀-桃園",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-27",
-    "next_date": "2026-12-24",
-    "last_completed_date": "2026-12-24",
-    "last_attempted_date": "2026-12-24",
-    "completed_trading_days": 239,
-    "rows_written": 393794,
-    "status": "pending",
-    "updated_at": "2026-12-24T19:40:34Z"
+    "end_date": "2026-12-28",
+    "next_date": null,
+    "last_completed_date": "2026-12-28",
+    "last_attempted_date": "2026-12-28",
+    "completed_trading_days": 240,
+    "rows_written": 394865,
+    "status": "complete",
+    "updated_at": "2026-12-28T23:30:59Z"
   }
 }
