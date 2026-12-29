@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "9661",
   "securities_trader": "富邦-新店",
-  "generated_at": "2026-12-28T23:31:32Z",
+  "generated_at": "2026-12-29T20:58:44Z",
   "date_range": {
     "start": "2021-07-01",
-    "end": "2026-12-28",
+    "end": "2026-12-29",
     "min_observed_date": "2021-07-01",
-    "max_observed_date": "2026-12-28"
+    "max_observed_date": "2026-12-29"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9661_富邦新店/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9661_富邦新店/derived/stock_daily_agg.parquet",
-    "row_count": 1273398,
+    "row_count": 1274374,
     "min_date": "2021-07-01",
-    "max_date": "2026-12-28",
+    "max_date": "2026-12-29",
     "distinct_stock_count": 2892
   },
   "checkpoint": {
     "securities_trader_id": "9661",
     "securities_trader": "富邦-新店",
     "start_date": "2021-07-01",
-    "end_date": "2026-12-28",
+    "end_date": "2026-12-29",
     "next_date": null,
-    "last_completed_date": "2026-12-28",
-    "last_attempted_date": "2026-12-28",
-    "completed_trading_days": 1338,
-    "rows_written": 6095080,
+    "last_completed_date": "2026-12-29",
+    "last_attempted_date": "2026-12-29",
+    "completed_trading_days": 1339,
+    "rows_written": 6100544,
     "status": "complete",
-    "updated_at": "2026-12-28T23:31:32Z"
+    "updated_at": "2026-12-29T20:58:44Z"
   }
 }

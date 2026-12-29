@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "9667",
   "securities_trader": "富邦-台南",
-  "generated_at": "2026-12-28T23:31:34Z",
+  "generated_at": "2026-12-29T20:58:46Z",
   "date_range": {
     "start": "2026-01-01",
-    "end": "2026-12-28",
+    "end": "2026-12-29",
     "min_observed_date": "2026-01-02",
-    "max_observed_date": "2026-12-28"
+    "max_observed_date": "2026-12-29"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9667_富邦_台南/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9667_富邦_台南/derived/stock_daily_agg.parquet",
-    "row_count": 269554,
+    "row_count": 270429,
     "min_date": "2026-01-02",
-    "max_date": "2026-12-28",
+    "max_date": "2026-12-29",
     "distinct_stock_count": 2705
   },
   "checkpoint": {
     "securities_trader_id": "9667",
     "securities_trader": "富邦-台南",
     "start_date": "2026-01-01",
-    "end_date": "2026-12-28",
+    "end_date": "2026-12-29",
     "next_date": null,
-    "last_completed_date": "2026-12-28",
-    "last_attempted_date": "2026-12-28",
-    "completed_trading_days": 240,
-    "rows_written": 1530101,
+    "last_completed_date": "2026-12-29",
+    "last_attempted_date": "2026-12-29",
+    "completed_trading_days": 241,
+    "rows_written": 1534301,
     "status": "complete",
-    "updated_at": "2026-12-28T23:31:34Z"
+    "updated_at": "2026-12-29T20:58:46Z"
   }
 }

@@ -1,12 +1,12 @@
 {
   "securities_trader_id": "9227",
   "securities_trader": "凱基-城中",
-  "generated_at": "2026-12-28T23:31:20Z",
+  "generated_at": "2026-12-29T20:58:34Z",
   "date_range": {
     "start": "2021-07-01",
-    "end": "2026-12-28",
+    "end": "2026-12-29",
     "min_observed_date": "2021-07-01",
-    "max_observed_date": "2026-12-28"
+    "max_observed_date": "2026-12-29"
   },
   "raw": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9227_凱基_城中/raw/trading_daily_detail.parquet",
@@ -14,22 +14,22 @@
   },
   "derived": {
     "path": "/home/runner/work/FinMindC/FinMindC/data/branches/9227_凱基_城中/derived/stock_daily_agg.parquet",
-    "row_count": 907521,
+    "row_count": 908247,
     "min_date": "2021-07-01",
-    "max_date": "2026-12-28",
-    "distinct_stock_count": 2795
+    "max_date": "2026-12-29",
+    "distinct_stock_count": 2797
   },
   "checkpoint": {
     "securities_trader_id": "9227",
     "securities_trader": "凱基-城中",
     "start_date": "2021-07-01",
-    "end_date": "2026-12-28",
+    "end_date": "2026-12-29",
     "next_date": null,
-    "last_completed_date": "2026-12-28",
-    "last_attempted_date": "2026-12-28",
-    "completed_trading_days": 1338,
-    "rows_written": 3552136,
+    "last_completed_date": "2026-12-29",
+    "last_attempted_date": "2026-12-29",
+    "completed_trading_days": 1339,
+    "rows_written": 3555344,
     "status": "complete",
-    "updated_at": "2026-12-28T23:31:20Z"
+    "updated_at": "2026-12-29T20:58:34Z"
   }
 }
