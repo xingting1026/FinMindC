@@ -1,10 +1,10 @@
 {
   "securities_trader_id": "980h",
   "securities_trader": "元大-台北",
-  "generated_at": "2026-12-31T20:42:01Z",
+  "generated_at": "2027-01-01T21:00:38Z",
   "date_range": {
     "start": "2021-07-01",
-    "end": "2026-12-31",
+    "end": "2027-01-01",
     "min_observed_date": "2021-07-01",
     "max_observed_date": "2026-12-31"
   },
@@ -23,13 +23,13 @@
     "securities_trader_id": "980h",
     "securities_trader": "元大-台北",
     "start_date": "2021-07-01",
-    "end_date": "2026-12-31",
-    "next_date": null,
+    "end_date": "2027-01-01",
+    "next_date": "2026-12-31",
     "last_completed_date": "2026-12-31",
     "last_attempted_date": "2026-12-31",
     "completed_trading_days": 1341,
     "rows_written": 3527375,
-    "status": "complete",
+    "status": "pending",
     "updated_at": "2026-12-31T20:42:01Z"
   }
 }
